@@ -132,3 +132,10 @@ ignore = ["BLE001"]
 # target-version` and `requires-python`.
 python_version = "3.11"
 ignore_missing_imports = true
+
+# rpds-py (via mcp -> jsonschema) ships stubs in 3.12 syntax from 2026.12, which
+# mypy cannot parse at 3.11. Nothing here imports it, so don't read them.
+[[tool.mypy.overrides]]
+module = ["rpds", "rpds.*"]
+follow_imports = "skip"
+follow_imports_for_stubs = true
