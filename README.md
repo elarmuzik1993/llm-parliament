@@ -1,4 +1,4 @@
-# LLM Parliament
+# LLM Parliament MCP
 
 [![PyPI version](https://img.shields.io/pypi/v/llm-parliament.svg)](https://pypi.org/project/llm-parliament/)
 [![Python](https://img.shields.io/pypi/pyversions/llm-parliament.svg)](https://pypi.org/project/llm-parliament/)
